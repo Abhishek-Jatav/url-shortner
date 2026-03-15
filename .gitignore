@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.vscode
+.idea
+
+# Node modules (in case root ever installs packages)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Build folders
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
