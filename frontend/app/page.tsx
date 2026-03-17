@@ -1,4 +1,5 @@
 import LinkForm from "./components/LinkForm";
+import PortfolioButton from "./components/PortfolioButton";
 import Link from "next/link";
 
 export default function Home() {
@@ -20,12 +21,7 @@ export default function Home() {
             Dashboard
           </Link>
 
-          <Link
-            href="https://nexabuild-abhishek-jatav.netlify.app/"
-            target="_blank"
-            className="border border-gray-400 text-gray-200 px-6 py-3 rounded-lg hover:bg-gray-700 transition">
-            Portfolio
-          </Link>
+          <PortfolioButton />
         </div>
       </div>
 
